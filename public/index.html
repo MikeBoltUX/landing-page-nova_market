@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nueva Página con Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        :root {
+            --cards-purple: #3A2B53;
+            --subtitles-yellow: #DBAB31;
+            --brand-red: #b91c1c;
+            --accent-yellow: #FFB430;
+        }
+
+        summary::-webkit-details-marker {
+                display: none;
+            }
+            
+            summary:focus {
+                outline: none;
+            }
+
+            swiper-container {
+                width: 100%;
+                height: 100%;
+                padding: 0 0.75rem;
+                overflow: hidden;
+                
+            }
+    </style>
+</head>
+<body class="bg-purple-100 antialiased font-sans">
+
+    <header class="bg-white shadow-sm">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> <!-- headerContainer -->
+            <nav class="flex justify-between items-center h-16"> <!-- navbar -->
+                <!-- Logo -->
+                <div>
+                    <a href="/" class="flex items-center">
+                     <img src="./images/landing/Logo_SVG.svg" alt="Ant Devs Logo" class="h-9">
+                    </a>
+                </div>
+                
+                <!-- Nav links -->
+                <ul class="hidden min-[813px]:flex items-center h-full"> 
+                    <li class="mr-20 h-full">
+                        <a href="#" class="text-gray-900 flex items-center h-full">Portfolio</a>
+                    </li>
+                    <li class="mr-20 h-full">
+                        <a href="#" class="text-gray-900 flex items-center h-full">Services</a>
+                    </li>
+                    <li class="mr-20 h-full">
+                        <a href="#" class="text-gray-900 flex items-center h-full">Contact</a>
+                    </li>
+                    <li class="h-full">
+                        <a href="#" class="text-gray-900 flex items-center h-full">Blog</a>
+                    </li>
+                </ul>
+                    <!-- CTA Button -->
+                <button class="bg-[var(--brand-red)] text-lg text-gray-50 font-bold px-6 py-2 rounded-full">
+                    LET'S GET STARTED
+                </button>
+                
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="py-12 lg:py-32">
+            <!-- hero container -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"> 
+                <!-- hero wrapper grid -->
+                <div class="grid md:grid-cols-2 gap-7 lg:gap-9 items-center"> 
+                    
+                    <!-- hero content -->
+                    <div class="flex flex-col gap-3 text-center md:text-left">
+                        <h5 class="text-[var(--brand-red)] font-bold text-lg">SEO as infrastructure</h5>
+                        <h1 class="text-3xl md:text-5xl font-bold text-gray-900 leading/relaxed text-balance">
+                            SEARCH-READY FOUNDATIONS FOR LONG-TERM GROWTH
+                        </h1>
+                        <p class="text-gray-900 text-balance">
+                            SEO defines how search engines interpret your site: its structure, hierarchy, and intent. When done at the foundation level, 
+                            every page contributes to sustainable, long-term growth.
+                        </p>
+                    
+                        <div class="mt-6 sm:mt-14">
+                            <button class="bg-[var(--brand-red)] text-lg text-gray-50 font-bold px-8 py-3 rounded-full w-full sm:w-auto">
+                                BOOK A DISCOVERY CALL
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- hero image -->
+                    <div>
+                        <img src="images/landing/Group 3298.svg" alt="SEO as infrastructure" class="w-full h-auto"> 
+                    </div>
+                    
+                </div>
+            </div>
+        </section>
+
+        <!-- what we build section -->
+        <section class="py-12 lg:py-32 text-gray-50 bg-gradient-to-b from-[#40185F] to-[#180634]">
+            <!-- container -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-32 lg:gap-64">
+                <!-- what we build wrapper-->
+                <div class="grid md:grid-cols-2 gap-8 lg:gap-9 items-center"> 
+
+                    <!-- section image -->
+                    <div class="relative aspect-[3/2] h-auto max-w-[553px] mx-auto">
+                        <img src="images/landing/magnifier ant.svg" alt="SEO as infrastructure" class="w-full h-full"> 
+                    </div>
+                    
+                    <!-- text wrapper -->
+                    <div class="flex flex-col text-center sm:text-left">
+                        <header>
+                            <h5 class="text-[var(--subtitles-yellow)] font-bold text-lg mb-5">WHAT WE BUILD</h5>
+                            <h2 class="text-2xl md:text-4xl font-bold leading-normal md:leading-snug">
+                                WHAT BREAKS WHEN SEO ISN’T PART OF 
+                                <span class="relative inline-block before:absolute before:-inset-x-1 before:-inset-y-0.5 before:block before:-skew-y-2 before:bg-[var(--brand-red)]">
+                                    <span class="relative text-gray-50">THE FOUNDATION</span>
+                                </span>
+                            </h2>
+                        </header>
+                        <div class="text-pretty space-y-4 mt-7 lg:mt-10">
+                            <p>SEO rarely fails at launch. It fails quietly, months later, when growth should start.</p>
+                            
+                            <p>Without a search-ready foundation, platforms struggle to be clearly understood, traffic depends on constant spend, and scaling introduces friction instead of momentum.</p>
+                            
+                            <p>That’s why SEO works best when it’s designed into the structure, alongside UX, content, and performance.</p>
+                        </div>
+                    </div>
+                </div>
+        
+
+                <!-- Key Strengths-->
+                <div>
+                    <!-- text wrapper -->
+                    <div class="max-w-2xl">
+                        <header>
+                            <h5 class="text-[var(--subtitles-yellow)] font-bold text-lg mb-5">KEY STRENGTHS</h5>
+                            <h2 class="text-2xl md:text-3xl font-bold leading-normal md:leading-snug">
+                                OUR APPROACH
+                                <span class="relative inline-block before:absolute before:-inset-x-1 before:-inset-y-0.5 before:block before:-skew-y-2 before:bg-[var(--brand-red)]">
+                                    <span class="relative text-gray-50">TO SEO</span>
+                                </span>
+                            </h2>
+                        </header>
+                        <p class="mt-6 text-pretty text-base">
+                            We don't treat SEO as a checklist. We build it into the foundation, aligning structure, UX, content, and performance so growth is possible long after launch.
+                        </p>
+                    </div>
+                    <!-- cards -->
+                    <div class="text-gray-50 grid grid-cols-1 md:grid-cols-2 gap-8 mt-10 md:mt-20">
+                        <!-- Technical SEO Foundations card -->
+                        
+                        <article class="h-64 py-6 px-10 rounded-2xl bg-[var(--cards-purple)] border border-purple-900">
+                            <!-- card warapper -->
+                            <div class="flex flex-col gap-12">
+                                <!-- title and icon wrapper -->
+                                <div class="flex place-items-end justify-between gap-4">
+                                    <!-- card title -->
+                                    <div>
+                                        <h4 class="text-xl md:text-2xl font-bold uppercase">Technical SEO 
+                                            <span class="text-[var(--subtitles-yellow)]">Foundations</span>
+                                        </h4>
+                                    </div>
+                                    <!-- icon wrapper -->
+                                    <div class="shrink-0">
+                                        <img src="images/svg/technical seo.svg" 
+                                            alt="Icono Technical SEO" 
+                                            class="w-10 h-auto sm:w-12 sm:h-auto lg:w-14 lg:h-auto object-contain">
+                                    </div>
+                                </div>
+                                <div class="max-w-md">
+                                    <p class="text-pretty">Clean, scalable site structures built for performance, indexability, and long-term growth.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- ON-PAGE & CONTENT STRATEGY card -->
+                        <article class="h-64 py-6 px-10 rounded-2xl bg-[var(--cards-purple)] border border-purple-900">
+                            <!-- card warapper -->
+                            <div class="flex flex-col gap-12">
+                                <!-- title and icon wrapper -->
+                                <div class="flex place-items-end justify-between gap-4">
+                                    <!-- card title -->
+                                    <div>
+                                        <h4 class="text-xl md:text-2xl font-bold uppercase">ON-PAGE &
+                                            <span class="text-[var(--subtitles-yellow)]">Content Strategy</span>
+                                        </h4>
+                                    </div>
+                                    <!-- icon wrapper -->
+                                    <div class="shrink-0">
+                                        <img src="images/svg/content strategy.svg" 
+                                            alt="Icono Content Strategy" 
+                                            class="w-10 h-auto sm:w-12 sm:h-auto lg:w-14 lg:h-auto object-contain">
+                                    </div>
+                                </div>
+                                <div class="max-w-md">
+                                    <p class="text-pretty">Every page has a role. We define intent, hierarchy, and content relationships so visibility builds instead of competing with itself.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- UX-DRIVEN SEO STRATEGY card -->
+                        <article class="h-64 py-6 px-10 rounded-2xl bg-[var(--cards-purple)] border border-purple-900">
+                            <!-- card warapper -->
+                            <div class="flex flex-col gap-12">
+                                <!-- title and icon wrapper -->
+                                <div class="flex place-items-end justify-between gap-4">
+                                    <!-- card title -->
+                                    <div>
+                                        <h4 class="text-xl md:text-2xl font-bold uppercase">UX-DRIVEN
+                                            <span class="text-[var(--subtitles-yellow)]">SEO STRATEGY</span>
+                                        </h4>
+                                    </div>
+                                    <!-- icon wrapper -->
+                                    <div class="shrink-0">
+                                        <img src="images/svg/ux driven.svg" 
+                                            alt="Icono Content Strategy" 
+                                            class="w-10 h-auto sm:w-12 sm:h-auto lg:w-14 lg:h-auto object-contain">
+                                    </div>
+                                </div>
+                                <div class="max-w-md">
+                                    <p class="text-pretty">Clarity, usability, and engagement aren’t just good UX, they’re ranking signals. We align user experience with search behavior.</p>
+                                </div>
+                            </div>
+                        </article>
+
+                        <!-- DATA-DRIVEN ITERATION card -->
+                        <article class="h-64 py-6 px-10 rounded-2xl bg-[var(--cards-purple)] border border-purple-900">
+                            <!-- card warapper -->
+                            <div class="flex flex-col gap-12">
+                                <!-- title and icon wrapper -->
+                                <div class="flex place-items-end justify-between gap-4">
+                                    <!-- card title -->
+                                    <div>
+                                        <h4 class="text-xl md:text-2xl font-bold uppercase">DATA-DRIVEN
+                                            <span class="text-[var(--subtitles-yellow)]">ITERATION</span>
+                                        </h4>
+                                    </div>
+                                    <!-- icon wrapper -->
+                                    <div class="shrink-0">
+                                        <img src="images/svg/iteration.svg" 
+                                            alt="Icono Content Strategy" 
+                                            class="w-10 h-auto sm:w-12 sm:h-auto lg:w-14 lg:h-auto object-contain">
+                                    </div>
+                                </div>
+                                <div class="max-w-md">
+                                    <p class="text-pretty">SEO isn’t a one-time setup. We measure, learn, and refine over time so decisions are driven by real behavior, not assumptions.</p>
+                                </div>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+        </section>
+        
+        
+        <!-- how it fits section -->
+        <section class="py-12 lg:py-32">
+            <!-- container -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- header section -->
+                <header class="text-center mb-16 text-gray-900">
+                    <h5 class="text-[var(--brand-red)] font-bold text-lg mb-8">HOW IT FITS</h5>
+                    <h2 class="text-2xl md:text-4xl font-bold leading-normal md:leading-snug mb-10">
+                                SEO 
+                                <span class="relative inline-block before:absolute before:-inset-x-1 before:-inset-y-0.5 before:block before:-skew-y-2 before:bg-[var(--brand-red)]">
+                                    <span class="relative text-gray-50">STRENGTHENS</span>
+                                </span> EVERYTHING YOU BUILD 
+                                
+                    </h2>
+                    <p class="max-w-[731px] mx-auto text-base text-pretty">
+                        SEO delivers the most value when it's integrated into a larger system. Designing structure, UX, and content together makes your platform easier to understand, easier to find, and easier to grow.
+                    </p>
+                </header>
+                <!-- cards wrapper -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8 lg:gap-5">
+                    <!-- SEO + CUSTOM ECOMMERCE card -->
+                    <article class="bg-[var(--cards-purple)] px-12 py-20 rounded-3xl min-h-[400px] flex flex-col border border-teal-400">
+                        <h3 class="text-xl md:text-2xl font-bold uppercase text-gray-50 leading-[1.1] mb-9">
+                            SEO + 
+                            <span class="text-[var(--subtitles-yellow)]">
+                                CUSTOM <br> ECOMMERCE
+                            </span>
+                        </h3>
+                        <div class="space-y-6 text-gray-50 text-basetext-pretty">
+                            <p>Category logic, product hierarchy, and internal linking designed to scale.</p>
+                            <p class="font-bold">Organic visibility scales with your catalog.</p>
+                        </div>
+                    </article>
+
+                    <!-- SEO + SHOPIFY BUILDS card -->
+                    <article class="bg-[var(--cards-purple)] px-12 py-20 rounded-3xl min-h-[400px] flex flex-col border border-teal-400">
+                        <h3 class="text-xl md:text-2xl font-bold uppercase text-gray-50 leading-[1.1] mb-9">
+                            SEO + 
+                            <span class="text-[var(--subtitles-yellow)]">
+                                SHOPIFY <br> BUILDS
+                            </span>
+                        </h3>
+                        <div class="text-gray-50 text-base text-pretty">
+                            <p>Optimized collections, product discovery, and content structure that reduce long-term dependency on ads.</p>
+                            
+                        </div>
+                    </article>
+
+                    <!-- SEO + CUSTOM WEB PLATFORMS card -->
+                    <article class="bg-[var(--cards-purple)] px-12 py-20 rounded-3xl min-h-[400px] flex flex-col border border-teal-400">
+                        <h3 class="text-xl md:text-2xl font-bold uppercase text-gray-50 leading-[1.1] mb-9">
+                            SEO + 
+                            <span class="text-[var(--subtitles-yellow)]">
+                                CUSTOM <br> WEB PLATFORMS
+                            </span>
+                        </h3>
+                        <div class="text-gray-50 text-base text-pretty">
+                            <p>Search-ready architecture for platforms that evolve over time, without structural rewrites later.</p>
+                            
+                        </div>
+                    </article>
+
+                </div>
+            </div>
+        </section>
+
+        <!-- swiper section -->
+        <section class="py-12 lg:py-32">
+            <!-- container --> 
+            <div class="mx-auto px-3">
+                <!-- section header -->
+                <header class="mb-16 text-gray-900 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-pretty">
+                    <h5 class="text-[var(--brand-red)] font-bold text-lg mb-8">OUR PROCESS</h5>
+                    <h2 class="text-2xl md:text-4xl font-bold leading-normal md:leading-snug mb-10">
+                        A 
+                        <span class="relative inline-block before:absolute before:-inset-x-1 before:-inset-y-0.5 before:block before:-skew-y-2 before:bg-[var(--brand-red)]">
+                            <span class="relative text-gray-50">STRUCTURED PROCESS</span>
+                        </span> WHERE SEO SUPPORTS LONG-TERM GROWTH 
+                    </h2>
+                    
+                </header>
+                <!-- dash line ant -->
+                <div class="hidden lg:flex items-center justify-between mb-10 relative h-10 max-w-7xl mx-auto">
+                    <div class="absolute w-full h-1 z-0 top-1/2 -translate-y-1/2" 
+                        style="background-image: linear-gradient(to right, #111827 50%, rgba(255,255,255,0) 0%); 
+                                background-size: 36px 3px;">
+                    </div>
+                    <!-- first dot -->
+                    <div class="w-7 h-7 bg-gray-900 rounded-full relative z-10"></div>
+                    <!-- ant icon wrapper -->
+                    <div class="px-1 relative z-10">
+                        <div class="w-16 h-11">
+                            <img src="images/svg/littleSpider.svg" alt="Ant Process" class="w-full h-full object-contain">
+                        </div>
+                    </div>
+                    <!-- second dot -->
+                    <div class="w-7 h-7 bg-gray-900 rounded-full relative z-10"></div>
+                </div>
+
+                
+
+                
+            </div>
+            <!-- Swiper -->
+            <swiper-container class="mySwiper" init="false">
+                <!-- Swiper slide DISCOVERY & ALIGNMENT -->
+                <swiper-slide class="bg-[var(--cards-purple)] px-14 py-10 rounded-3xl h-[398px] flex flex-col gap-12 border border-gray-500 text-gray-50">
+                    <!-- ícono -->
+                    <div class="shrink-0">
+                        <img src="images/svg/technical seo.svg" 
+                        alt="Icono Technical SEO" 
+                        class="w-10 h-auto sm:w-12 sm:h-auto lg:w-14 lg:h-auto object-contain">
+                    </div>
+                    <!-- title -->
+                    <h3 class="text-xl md:text-2xl font-bold uppercase leading-[1.1]">
+                        DISCOVERY &<br>
+                        <span class="text-[var(--subtitles-yellow)]">ALIGNMENT</span>
+                    </h3>
+                    <!-- paragraph -->
+                    <div class="text-base text-pretty">
+                        <p>Define goals, audience search intent, and growth opportunities before structure is set.</p>
+                    </div>
+                </swiper-slide>
+
+                <!-- Swiper slide SEO ARCHITECTURE -->
+                <swiper-slide class="bg-[var(--cards-purple)] px-14 py-10 rounded-3xl h-[398px] flex flex-col gap-12 border border-gray-500 text-gray-50">
+                    <!-- ícono -->
+                    <div class="shrink-0">
+                        <img src="images/svg/technical seo.svg" 
+                        alt="Icono Technical SEO" 
+                        class="w-10 h-auto sm:w-12 sm:h-auto lg:w-14 lg:h-auto object-contain">
+                    </div>
+                    <!-- title -->
+                    <h3 class="text-xl md:text-2xl font-bold uppercase leading-[1.1]">
+                        SEO<br>
+                        <span class="text-[var(--subtitles-yellow)]">ARCHITECTURE</span>
+                    </h3>
+                    <!-- paragraph -->
+                    <div class="text-base text-pretty">
+                        <p>Plan site structure, hierarchy, and page roles with search clarity in mind.</p>
+                    </div>
+                </swiper-slide>
+
+                <!-- Swiper slide UX & CONTENT FLOW -->
+                <swiper-slide class="bg-[var(--cards-purple)] px-14 py-10 rounded-3xl h-[398px] flex flex-col gap-12 border border-gray-500 text-gray-50">
+                    <!-- ícono -->
+                    <div class="shrink-0">
+                        <img src="images/svg/technical seo.svg" 
+                        alt="Icono Technical SEO" 
+                        class="w-10 h-auto sm:w-12 sm:h-auto lg:w-14 lg:h-auto object-contain">
+                    </div>
+                    <!-- title -->
+                    <h3 class="text-xl md:text-2xl font-bold uppercase leading-[1.1]">
+                        UX &<br>
+                        <span class="text-[var(--subtitles-yellow)]">CONTENT FLOW</span>
+                    </h3>
+                    <!-- paragraph -->
+                    <div class="text-base text-pretty">
+                        <p>Design navigation and content relationships that support discoverability.</p>
+                    </div>
+                </swiper-slide>
+
+                <!-- Swiper slide BUILD & IMPLEMENTATION -->
+                <swiper-slide class="bg-[var(--cards-purple)] px-14 py-10 rounded-3xl h-[398px] flex flex-col gap-12 border border-gray-500 text-gray-50">
+                    <!-- ícono -->
+                    <div class="shrink-0">
+                        <img src="images/svg/technical seo.svg" 
+                        alt="Icono Technical SEO" 
+                        class="w-10 h-auto sm:w-12 sm:h-auto lg:w-14 lg:h-auto object-contain">
+                    </div>
+                    <!-- title -->
+                    <h3 class="text-xl md:text-2xl font-bold uppercase leading-[1.1]">
+                        BUILD &<br>
+                        <span class="text-[var(--subtitles-yellow)]">IMPLEMENTATION</span>
+                    </h3>
+                    <!-- paragraph -->
+                    <div class="text-base text-pretty">
+                        <p>Creating a prototype with concise documentation for handoff.</p>
+                    </div>
+                </swiper-slide>
+
+                <!-- Swiper slide MEASUREMENT & ITERATION -->
+                <swiper-slide class="bg-[var(--cards-purple)] px-14 py-10 rounded-3xl h-[398px] flex flex-col gap-12 border border-gray-500 text-gray-50">
+                    <!-- ícono -->
+                    <div class="shrink-0">
+                        <img src="images/svg/technical seo.svg" 
+                        alt="Icono Technical SEO" 
+                        class="w-10 h-auto sm:w-12 sm:h-auto lg:w-14 lg:h-auto object-contain">
+                    </div>
+                    <!-- title -->
+                    <h3 class="text-xl md:text-2xl font-bold uppercase leading-[1.1]">
+                        MEASUREMENT<br>
+                        <span class="text-[var(--subtitles-yellow)]">& ITERATION</span>
+                    </h3>
+                    <!-- paragraph -->
+                    <div class="text-base text-pretty">
+                        <p>Monitor behavior, learn from data, and refine continuously after launch.</p>
+                    </div>
+                </swiper-slide>
+            </swiper-container>
+
+        </section>
+
+        <!-- consultation section-->
+        <section class="py-12 lg:py-32 text-gray-50">
+            <!-- consultation section Container-->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <!-- content wrapper-->
+                <div class="bg-gradient-to-b from-[#632D8D] to-[#190636] rounded-3xl lg:px-36 lg:py-24 p-10 flex flex-col md:flex-row items-center gap-12 lg:gap-36">
+                    <!-- text wrapper-->
+                    <div class="flex flex-col md:max-w-sm">
+                        <header class="mb-5 text-pretty">
+                            <h2 class="text-2xl md:text-4xl font-bold leading-normal md:leading-snug">
+                                NEED 
+                                <span class="relative inline-block before:absolute before:-inset-x-1 before:-inset-y-0.5 before:block before:-skew-y-2 before:bg-[var(--brand-red)]">
+                                    <span class="relative text-gray-50">EXPERT</span>
+                                </span>
+                                <br class="hidden md:inline"> 
+                                GUIDANCE?
+                            </h2>
+                        </header>
+                        <div class="md:max-w-96">
+                            <p class="text-base text-pretty">
+                                Tell us what you're trying to achieve or what's holding you back, and we'll strategically guide you on what your business truly needs, no strings attached.
+                            </p>
+                        </div>
+
+                        <div class="mt-5">
+                            <button class="bg-[var(--brand-red)] text-lg text-gray-50 font-bold px-8 py-3 rounded-full w-full md:w-auto">
+                                BOOK A 30-MINUTE CONSULTATION
+                            </button>
+                        </div>
+                    </div> 
+                
+                    <!-- image -->
+                    <div class="flex-1 w-full max-w-sm md:max-w-none flex items-center justify-center">
+                        <img src="images/svg/antHeadset.svg" alt="consultation support image" class="aspect-3/2 object-cover">
+                    </div>
+
+                </div>
+
+            </div>
+        </section>
+        
+        <!-- Solution paths section-->
+        <section class="py-12 lg:py-32 text-gray-50 bg-[linear-gradient(180deg,#632D8D_0%,#190636_100%)]">
+            <!-- section container -->
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-[160px] md:space-y-[240px]">
+                <!-- PATH PLANS SECTION -->
+                <div>
+                    <!-- header wrapper -->
+                    <div class="flex flex-col md:flex-row items-center gap-10 lg:gap-12 mb-14 lg:mb-28">
+                        <header>
+                            <h2 class="text-2xl md:text-4xl font-bold leading-normal md:leading-snug text-balance mb-5">
+                                    <span class="relative inline-block before:absolute before:-inset-x-1 before:-inset-y-0.5 before:block before:-skew-y-2 before:bg-[var(--brand-red)]">
+                                        <span class="relative text-gray-50">STILL NOT SURE?</span>
+                                    </span>
+                                    FIND THE RIGHT PATH TO REACH YOUR GOALS
+                                    
+                            </h2>
+                            <p class="text-base lg:max-w-md leading-relaxed text-pretty">
+                                Not every ecommerce business needs the same tools — and that’s the point. We designed four specialized paths to match your goals, resources, and growth stage.
+                            </p>
+                        </header>
+
+                        
+                        <div class="w-full max-w-[380px] h-auto aspect-3/2">
+                            <img src="images/svg/Group 2580@2x.png" alt="Solution paths image">
+                        </div>
+                                
+                            
+                    </div>
+                    
+                    <!-- cards grid wrapper -->
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-7 md:gap-6">
+                        <!-- Explore our Shopify solutions card -->
+                        <article class="bg-[var(--cards-purple)] px-10 lg:px-14 py-10 lg:py-10 rounded-3xl flex flex-col gap-4">
+                            <h4 class="text-xl md:text-2xl font-bold text-balance">
+                                Prefer a hosted platform with limitless potential?
+                            </h4>
+                            <p class="text-base leading-relaxed text-pretty max-w-[372px] mb-8">
+                                We turn Shopify into your growth engine, with custom storefronts, Shopify Hydrogen setups, and performance-driven optimization.
+                            </p>
+                            <a href="#" class="inline-flex items-center gap-3 text-[var(--accent-yellow)] font-medium uppercase text-base md:text-lg tracking-widest">
+                                <span class="text-lg">→</span> 
+                                Explore our Shopify solutions
+                            </a>
+                        </article>
+
+                        <!-- Optimize your store design card -->
+                        <article class="bg-[var(--cards-purple)] px-10 lg:px-14 py-10 lg:py-10 rounded-3xl flex flex-col gap-4">
+                            <h4 class="text-xl md:text-2xl font-bold text-balance">
+                                Already have a store but need better conversions?
+                            </h4>
+                            <p class="text-base leading-relaxed text-pretty max-w-[372px] mb-8">
+                                UX / UI redesigns that transform your existing platform into a high-converting, seamless shopping experience.
+                            </p>
+                            <a href="#" class="inline-flex items-center gap-3 text-[var(--accent-yellow)] font-medium uppercase text-base md:text-lg tracking-widest">
+                                <span class="text-lg">→</span> 
+                                Optimize your store design
+                            </a>
+                        </article>
+
+                        <!-- Boost your SEO card -->
+                        <article class="bg-[var(--cards-purple)] px-10 lg:px-14 py-10 lg:py-10 rounded-3xl flex flex-col gap-4">
+                            <h4 class="text-xl md:text-2xl font-bold text-balance">
+                                Struggling to get visibility or organic traffic?
+                            </h4>
+                            <p class="text-base leading-relaxed text-pretty max-w-[372px] mb-8">
+                                We help your store climb search rankings with optimized site structure, performance, and content strategy, designed to convert traffic into customers.
+                            </p>
+                            <a href="#" class="inline-flex items-center gap-3 text-[var(--accent-yellow)] font-medium uppercase text-base md:text-lg tracking-widest">
+                                <span class="text-lg">→</span> 
+                                Boost your SEO
+                            </a>
+                        </article>
+
+                        <!-- Compare Shopify Plans card -->
+                        <article class="bg-[var(--cards-purple)] px-10 lg:px-14 py-10 lg:py-10 rounded-3xl flex flex-col gap-4">
+                            <h4 class="text-xl md:text-2xl font-bold text-balance">
+                                Looking for affordable ecommerce starter plans?
+                            </h4>
+                            <p class="text-base leading-relaxed text-pretty max-w-[372px] mb-14">
+                                Choose a plan that fits your company's stage, and grow with us by your side.
+                            </p>
+                            <a href="#" class="inline-flex items-center gap-3 text-[var(--accent-yellow)] font-medium uppercase text-base md:text-lg tracking-widest">
+                                <span class="text-lg">→</span> 
+                                Compare Shopify Plans
+                            </a>
+                        </article>
+                    </div>
+                </div>
+            
+                <!-- FAQ Section -->
+                <div>
+                
+                    <header class="mb-11">
+                        <h2 class="text-2xl md:text-4xl font-bold leading-normal md:leading-snug text-balance mb-5">
+                            FAQ:
+                            <span class="relative inline-block before:absolute before:-inset-x-1 before:-inset-y-0.5 before:block before:-skew-y-2 before:bg-[var(--brand-red)]">
+                                <span class="relative text-gray-50">REAL QUESTIONS</span>
+                            </span>
+                            FROM REAL BUSINESSES
+                            
+                        </h2>
+                    </header>
+                    <!-- FAQ Accordion List wrapper -->
+                    <div class="space-y-5">
+                        
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary class="flex items-center justify-between p-4 list-none text-gray-900 font-regular cursor-pointer">
+                                <span>What is SEO and why is it important for my website?</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-gray-900 transition-transform duration-300 group-open:rotate-180">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </summary>
+                            <!-- answer -->
+                            <div class="px-5 pb-5 text-gray-900">
+                                
+                            </div>
+                        </details>
+
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary class="flex items-center justify-between p-4 list-none text-gray-900 font-regular cursor-pointer">
+                                </span>Can SEO be added after a website is built?</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-gray-900 transition-transform duration-300 group-open:rotate-180">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </summary>
+                            <!-- answer -->
+                            <div class="px-5 pb-5 text-gray-900">
+                                
+                            </div>
+                        </details>
+
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary class="flex items-center justify-between p-4 list-none text-gray-900 font-regular cursor-pointer">
+                                </span>How long does SEO take to show results?</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-gray-900 transition-transform duration-300 group-open:rotate-180">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </summary>
+                            <!-- answer -->
+                            <div class="px-5 pb-5 text-gray-900">
+                                
+                            </div>
+                        </details>
+
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary class="flex items-center justify-between p-4 list-none text-gray-900 font-regular cursor-pointer">
+                                </span>Do I still need SEO if I run paid ads?</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-gray-900 transition-transform duration-300 group-open:rotate-180">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </summary>
+                            <!-- answer -->
+                            <div class="px-5 pb-5 text-gray-900">
+                                
+                            </div>
+                        </details>
+
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary class="flex items-center justify-between p-4 list-none text-gray-900 font-regular cursor-pointer">
+                                </span>Is SEO a one-time setup?</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-gray-900 transition-transform duration-300 group-open:rotate-180">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </summary>
+                            <!-- answer -->
+                            <div class="px-5 pb-5 text-gray-900">
+                                
+                            </div>
+                        </details>
+
+                        <details class="group bg-gray-50 rounded-xl overflow-hidden">
+                            <summary class="flex items-center justify-between p-4 list-none text-gray-900 font-regular cursor-pointer">
+                                </span>Is SEO worth it for small or growing businesses?</span>
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor" class="w-5 h-5 text-gray-900 transition-transform duration-300 group-open:rotate-180">
+                                    <path stroke-linecap="round" stroke-linejoin="round" d="m19.5 8.25-7.5 7.5-7.5-7.5" />
+                                </svg>
+                            </summary>
+                            <!-- answer -->
+                            <div class="px-5 pb-5 text-gray-900">
+                                
+                            </div>
+                        </details>
+
+                    </div>
+                </div>
+                
+                <!-- CONTACT US SECTION -->
+                <div class="bg-[var(--cards-purple)] border border-gray-500 rounded-3xl px-4 py-6 sm:px-10 sm:py-12 lg:px-[100px] lg:py-28">
+                    <!-- form header -->
+                    <header class="flex flex-col md:flex-row gap-3 lg:gap-20 md:items-end mb-7 md:mb-12">
+                        <div class="lg:max-w-72">
+                            <h5 class="text-[var(--subtitles-yellow)] font-bold text-lg mb-5">CONTACT US</h5>
+                            <h2 class="text-2xl md:text-3xl font-bold leading-normal md:leading-snug uppercase">
+                                LET’S BUILD YOUR GROWTH ENGINE
+                            </h2>
+                        </div>
+                        <div class="max-w-lg">
+                            <p class="text-base leading-relaxed text-pretty">
+                                If you're ready for an ecommerce solution that performs, scales, and evolves, Ant Devs is your partner for scalable digital growth.
+                            </p>
+                        </div>
+                    </header>
+
+                    <form class="grid grid-cols-1 md:grid-cols-2 gap-x-10 gap-y-7">
+                        
+                        <div class="flex flex-col gap-2">
+                            <label for="name" class="text-base">Name*</label>
+                            <input type="text" id="name" placeholder="John Doe" class="bg-gray-50 text-gray-900 text-base font-normal placeholder-gray-400 px-6 py-2.5 rounded-full w-full focus:outline-none focus:ring-2 focus:ring-[var(--accent-yellow)]">
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+                            <label for="email" class="text-base">Mail*</label>
+                            <input type="email" id="email" placeholder="John Doe" class="bg-gray-50 text-gray-900 text-base font-normal placeholder-gray-400 px-6 py-2.5 rounded-full w-full focus:outline-none focus:ring-2 focus:ring-[var(--accent-yellow)]">
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+                            <label for="phone" class="text-base">Phone*</label>
+                            <input type="tel" id="phone" placeholder="(555) 555 5555" class="bg-gray-50 text-gray-900 text-base font-normal placeholder-gray-400 px-6 py-2.5 rounded-full w-full focus:outline-none focus:ring-2 focus:ring-[var(--accent-yellow)]">
+                        </div>
+
+                        <div class="flex flex-col gap-2">
+                            <label for="company" class="text-base">Company name*</label>
+                            <input type="text" id="company" placeholder="Company" class="bg-gray-50 text-gray-900 text-base font-normal placeholder-gray-400 px-6 py-2.5 rounded-full w-full focus:outline-none focus:ring-2 focus:ring-[var(--accent-yellow)]">
+                        </div>
+
+                        <div class="flex flex-col gap-2 md:col-span-2">
+                            <label for="message" class="text-base">Message</label>
+                            <input type="text" id="message" placeholder="Write a comment here" class="bg-gray-50 text-gray-900 text-base font-normal placeholder-gray-400 px-6 py-2.5 rounded-full w-full focus:outline-none focus:ring-2 focus:ring-[var(--accent-yellow)]">
+                        </div>
+
+                        <div class="mt-9">
+                            <button type="button" class="bg-[var(--accent-yellow)] text-lg text-gray-900 font-bold px-6 py-2 rounded-full">
+                                TAKE THE NEXT STEP
+                            </button>
+                        </div>
+
+                    </form>
+                </div>
+            </div>
+        </section> 
+
+    </main>
+
+    <!-- footer  -->
+    <footer class="bg-gray-50 text-gray-900 py-16 lg:pt-24 lg:pb-12 relative">
+        <!-- footer container  -->
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div>
+                <!-- Logo -->
+                <div class="flex justify-center lg:justify-start lg:px-16">
+                    <a href="/" class="flex items-center">
+                        <img src="./images/landing/Logo_SVG.svg" alt="Ant Devs Logo" class="h-9">
+                    </a>
+                </div>
+                <!-- divider -->
+                <div class="mt-2 flex-1">
+                    <img src="./images/svg/Line 30.svg">
+                </div>
+                <!-- links wrapper -->
+                <div class="mt-9 flex flex-col md:flex-row justify-between items-center gap-8 lg:px-16">
+                    
+                    <div class="flex flex-col gap-4">
+                        <p class="text-xs uppercase tracking-wider">Copyright | Desarrollado por Antdevs</p>
+                    </div>
+
+                    <div class="flex gap-6 text-[10px] uppercase text-xs">
+                        <a href="#">Privacy Policy</a>
+                        <a href="#">Cookie Policy</a>
+                    </div>
+
+                </div>
+
+                <button class="absolute right-4 lg:right-10 top-1/2 -translate-y-1/2 w-12 h-12 bg-gray-100 rounded-full flex items-center justify-center hover:bg-gray-200 transition-colors shadow-sm">
+                    <svg xmlns="http://www.w3.org/2000/svg" class="w-5 h-5 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 10l7-7m0 0l7 7m-7-7v18" />
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </footer>
+            
+        
+
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-element-bundle.min.js"></script>
+        <script>
+            const swiperEl = document.querySelector('swiper-container');
+
+            const params = {
+                
+                initialSlide: 0,
+                spaceBetween: 20,
+                centeredSlides: false,
+                navigation: false,
+                pagination: false,
+                
+                // Breakpoints
+                breakpoints: {
+                    // de 0 a 388
+                    0: {
+                        slidesPerView: 1,
+                    },
+                    // de 389 a 767
+                    389: {
+                        slidesPerView: 1.3, 
+                    },
+                    // de 768 a 1153
+                    768: {
+                        slidesPerView: 2.3, 
+                    },
+                    // de 1154 a 1399
+                    1154: {
+                        slidesPerView: 3.4, 
+                    },
+                    // de 1400 para arriba
+                    1400: {
+                        slidesPerView: 4,
+                        spaceBetween: 25, 
+                        
+                    },
+                },
+            };
+
+            Object.assign(swiperEl, params);
+            swiperEl.initialize();
+        </script>
+
+</body>
+</html>

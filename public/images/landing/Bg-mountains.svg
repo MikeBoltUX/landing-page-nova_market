@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1920" height="1065" viewBox="0 0 1920 1065">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_83" data-name="Rectangle 83" width="1920" height="1065" fill="#fff" stroke="#707070" stroke-width="1"/>
+    </clipPath>
+    <linearGradient id="linear-gradient" x1="0.509" y1="1.292" x2="0.491" y2="-0.363" gradientUnits="objectBoundingBox">
+      <stop offset="0" stop-color="#fff"/>
+      <stop offset="0.07" stop-color="#e9f5f7"/>
+      <stop offset="0.24" stop-color="#b5dce4"/>
+      <stop offset="0.41" stop-color="#89c8d5"/>
+      <stop offset="0.58" stop-color="#67b9c9"/>
+      <stop offset="0.74" stop-color="#4faec0"/>
+      <stop offset="0.88" stop-color="#41a7bb"/>
+      <stop offset="1" stop-color="#3ca5ba"/>
+    </linearGradient>
+  </defs>
+  <g id="Background_mountains" data-name="Background mountains" clip-path="url(#clip-path)">
+    <g id="Capa_1-2" transform="translate(-52.297 171)">
+      <path id="Path_11" data-name="Path 11" d="M0,399.893C17.968,385.179,565.515,95.63,565.515,95.63l392.667,263.4L1314.7,0l625.583,468.581,237.15,347.343v588.95H17.968Z" fill="url(#linear-gradient)"/>
+    </g>
+  </g>
+</svg>

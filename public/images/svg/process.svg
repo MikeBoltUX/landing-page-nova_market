@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_351" data-name="Rectangle 351" width="50" height="50" fill="none" stroke="#fff" stroke-width="1"/>
+    </clipPath>
+  </defs>
+  <g id="Group_412" data-name="Group 412" clip-path="url(#clip-path)">
+    <path id="Path_567" data-name="Path 567" d="M24.465,15.084,48.99,7.231V40.445L24.464,48.3Z" transform="translate(0.535 1.163)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_568" data-name="Path 568" d="M24.99,15.084.465,7.23V40.444L24.989,48.3Z" transform="translate(0.01 1.163)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_569" data-name="Path 569" d="M49.515,8.319,24.99.465.466,8.318" transform="translate(0.01 0.075)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_570" data-name="Path 570" d="M21.306,6.641c0,.9-1.291,1.625-2.882,1.625s-2.883-.728-2.883-1.625,1.291-1.625,2.883-1.625S21.306,5.744,21.306,6.641Z" transform="translate(0.34 0.807)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_571" data-name="Path 571" d="M32.692,7.455c0,.9-1.291,1.625-2.882,1.625s-2.883-.728-2.883-1.625S28.219,5.83,29.811,5.83,32.692,6.558,32.692,7.455Z" transform="translate(0.589 0.938)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_572" data-name="Path 572" d="M7.43,15.861c1.2,0,2.175,1.43,2.175,3.193S8.63,22.249,7.43,22.249s-2.175-1.43-2.175-3.195S6.229,15.861,7.43,15.861Z" transform="translate(0.115 2.551)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_573" data-name="Path 573" d="M12.047,26.7c1.2,0,2.175,1.43,2.175,3.193s-.974,3.195-2.175,3.195-2.175-1.43-2.175-3.195S10.846,26.7,12.047,26.7Z" transform="translate(0.216 4.293)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_574" data-name="Path 574" d="M39.182,15.5c1.2,0,2.175,1.43,2.175,3.193s-.974,3.195-2.175,3.195-2.175-1.43-2.175-3.195S37.981,15.5,39.182,15.5Z" transform="translate(0.81 2.493)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_575" data-name="Path 575" d="M30.6,29.8c1.2,0,2.175,1.43,2.175,3.193S31.8,36.19,30.6,36.19,28.427,34.76,28.427,33,29.4,29.8,30.6,29.8Z" transform="translate(0.622 4.793)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <line id="Line_55" data-name="Line 55" x1="5.206" y1="1.727" transform="translate(10.944 5.041)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <line id="Line_56" data-name="Line 56" x2="6.976" y2="2.375" transform="translate(33.016 9.072)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <line id="Line_57" data-name="Line 57" x1="4.895" y1="1.006" transform="translate(0.476 20.599)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_576" data-name="Path 576" d="M14.128,30.471l3.931.961V23.094l6.632,2.12" transform="translate(0.309 3.714)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_577" data-name="Path 577" d="M24.464,16.428l6.224-1.46v6.147l6.661-1.562" transform="translate(0.535 2.407)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+    <path id="Path_578" data-name="Path 578" d="M48.81,31.5,43.853,33.33v-8.41l-8.065,1.654V33.33l-3.106.452" transform="translate(0.715 4.008)" fill="none" stroke="#fff" stroke-linecap="round" stroke-linejoin="round" stroke-width="0.929"/>
+  </g>
+</svg>

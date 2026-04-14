@@ -1,0 +1,21 @@
+<svg id="Group_409" data-name="Group 409" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="50" height="50" viewBox="0 0 50 50">
+  <defs>
+    <clipPath id="clip-path">
+      <rect id="Rectangle_349" data-name="Rectangle 349" width="50" height="50" fill="#fff"/>
+    </clipPath>
+  </defs>
+  <path id="Path_553" data-name="Path 553" d="M29.694,44.528l-.628-.628,2.968-2.968.627.629Zm5.936-5.935L35,37.965,37.968,35l.629.628Zm5.933-5.934-.627-.628L43.9,29.064l.627.628Z" transform="translate(0 0)" fill="#fff"/>
+  <path id="Path_554" data-name="Path 554" d="M20.306,44.528l-2.967-2.967.627-.629L20.933,43.9ZM14.37,38.593,11.4,35.626,12.031,35,15,37.965ZM8.436,32.659,5.469,29.692l.628-.628,2.967,2.967Z" transform="translate(0 0)" fill="#fff"/>
+  <path id="Path_555" data-name="Path 555" d="M6.1,20.931,5.469,20.3l2.967-2.968.628.629ZM12.032,15l-.629-.628L14.371,11.4l.628.628Zm5.934-5.934-.628-.628,2.967-2.967.628.628Z" transform="translate(0 0)" fill="#fff"/>
+  <path id="Path_556" data-name="Path 556" d="M43.9,20.931l-2.967-2.967.628-.629L44.531,20.3ZM37.968,15,35,12.029l.628-.628L38.6,14.368ZM32.034,9.062,29.067,6.095l.628-.628,2.967,2.967Z" transform="translate(0 0)" fill="#fff"/>
+  <g id="Group_408" data-name="Group 408">
+    <g id="Group_407" data-name="Group 407" clip-path="url(#clip-path)">
+      <path id="Path_557" data-name="Path 557" d="M31.639,22.28A29.736,29.736,0,0,1,27.7,35.058H22.3A29.753,29.753,0,0,1,18.36,22.28c5.546-3.1,5.691-10.044,5.691-10.044h.56V23.228a1.695,1.695,0,1,0,.777,0V12.235h.56s.145,6.943,5.691,10.045" transform="translate(0 0)" fill="#fff"/>
+      <rect id="Rectangle_344" data-name="Rectangle 344" width="7.979" height="3.359" transform="translate(21.011 34.4)" fill="#fff"/>
+      <rect id="Rectangle_345" data-name="Rectangle 345" width="2.53" height="2.53" transform="translate(23.209 1.789) rotate(-45)" fill="#fff"/>
+      <rect id="Rectangle_346" data-name="Rectangle 346" width="2.53" height="2.53" transform="translate(46.422 24.993) rotate(-45)" fill="#fff"/>
+      <rect id="Rectangle_347" data-name="Rectangle 347" width="2.53" height="2.53" transform="translate(0 24.998) rotate(-45)" fill="#fff"/>
+      <rect id="Rectangle_348" data-name="Rectangle 348" width="2.53" height="2.53" transform="translate(23.209 48.205) rotate(-45)" fill="#fff"/>
+    </g>
+  </g>
+</svg>
